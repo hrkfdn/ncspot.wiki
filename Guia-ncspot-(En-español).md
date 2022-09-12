@@ -5,6 +5,8 @@
 ### A tener en cuenta
 `ncspot` ofrece características que son legalmente incompatibles con Spotify gratuito, Revisar [comparación de cuentas] y [Directrices para usuarios de Spotify]. **Debes** tener una suscripción prémium de Spotify existente para usar `ncspot`.
 
+![Pantalla de búsqueda](https://github.com/hrkfdn/ncspot/blob/main/images/screenshot-thumb.png)
+
 [Ncurses]:https://es.wikipedia.org/wiki/Ncurses
 [Rust]:https://www.rust-lang.org/es/
 [Ncmpc]:https://musicpd.org/clients/ncmpc/
