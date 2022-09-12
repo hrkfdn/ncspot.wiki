@@ -42,3 +42,26 @@ scoop install ncspot
 ### En Linux
 
 instálelo usando el administrador de paquetes de su distribución;
+
+## Los atajos del teclado
+
+Las combinaciones de teclas que se enumeran a continuación están configuradas de forma predeterminada. Además, si usted
+compilo `ncspot` con soporte [MPRIS], es posible que pueda usar teclas de medios para controlar reproducción.
+
+[MPRIS]:https://wiki.archlinux.org/title/MPRIS
+
+### Navegación
+
+| Clave | Comando |
+|----------------------------------|------------------------------------------- -------------------------------------------------- |
+| <kbd>?</kbd> | Mostrar pantalla de ayuda. |
+| <kbd>F1</kbd> | Cola (Ver [comandos específicos](#queue)). |
+| <kbd>F2</kbd> | Búsqueda. |
+| <kbd>F3</kbd> | Biblioteca (Ver [comandos específicos](#library)). |
+| <kbd>F8</kbd> | Carátula del álbum (si se creó con la función de "portada"). |
+| <kbd>/</kbd> | Abra una barra de búsqueda similar a [Vim] (consulte [comandos específicos] (#vim-like-search-bar)). |
+| <kbd>:</kbd> | Abra un símbolo del sistema similar a [Vim] (consulte [comandos específicos] (#comandos similares a [Vim])). |
+| <kbd>Esc</kbd> | Cierre la barra de búsqueda similar a [Vim] o el símbolo del sistema. |
+| <kbd>Q</kbd> | Salir de `ncspot`. |
+
+[Vim]:https://invidious.snopyta.org/TmNa4y-K5Z8
