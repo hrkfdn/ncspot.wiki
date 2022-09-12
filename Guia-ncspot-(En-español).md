@@ -53,14 +53,14 @@ compilo `ncspot` con soporte [MPRIS], es posible que pueda usar teclas de medios
 ### Navegación
 
 | Clave | Comando |
-|----------------------------------|------------------------------------------- -------------------------------------------------- |
+|-------|---------|
 | <kbd>?</kbd> | Mostrar pantalla de ayuda. |
-| <kbd>F1</kbd> | Cola (Ver [comandos específicos](#queue)). |
+| <kbd>F1</kbd> | Lista de reproducción. |
 | <kbd>F2</kbd> | Búsqueda. |
-| <kbd>F3</kbd> | Biblioteca (Ver [comandos específicos](#library)). |
+| <kbd>F3</kbd> | Biblioteca. |
 | <kbd>F8</kbd> | Carátula del álbum (si se creó con la función de "portada"). |
-| <kbd>/</kbd> | Abra una barra de búsqueda similar a [Vim] (consulte [comandos específicos] (#vim-like-search-bar)). |
-| <kbd>:</kbd> | Abra un símbolo del sistema similar a [Vim] (consulte [comandos específicos] (#comandos similares a [Vim])). |
+| <kbd>/</kbd> | Abra una barra de búsqueda similar a [Vim]. |
+| <kbd>:</kbd> | Abra un símbolo del sistema similar a [Vim]. |
 | <kbd>Esc</kbd> | Cierre la barra de búsqueda similar a [Vim] o el símbolo del sistema. |
 | <kbd>Q</kbd> | Salir de `ncspot`. |
 
