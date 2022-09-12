@@ -12,3 +12,12 @@
 [Ncmpc]:https://musicpd.org/clients/ncmpc/
 [comparación de cuentas]:https://support.spotify.com/es/article/premium-plans/
 [Directrices para usuarios de Spotify]:https://www.spotify.com/es/legal/user-guidelines/
+
+## La comparación con la aplicación oficial
+Se utilizó <code>ps_mem</code> para analizar su rendimiento en Linux mientras se reproducía la misma canción:
+
+Cliente | Memoria Privada | Memoria Compartida | Total
+-- | -- | -- | --
+ncspot | 22.1 MiB | 24.1 MiB | 46.2 MiB
+Spotify | 407.3 MiB | 592.7 MiB | 1000.0 MiB
+
