@@ -1,3 +1,5 @@
+## Que es ncspot
+
 `ncspot` es un cliente de Spotify de [ncurses] escrito en [Rust] usando `librespot`. Está fuertemente inspirado en los clientes MPD de [ncurses], como [ncmpc]. Mi motivación era proporcionar una alternativa simple y amigable con los recursos al cliente oficial, como así como para soportar plataformas que actualmente no tienen un cliente de Spotify, como las distribuciones BSD.
 
 ### A tener en cuenta
