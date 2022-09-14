@@ -48,7 +48,8 @@ instálelo usando el administrador de paquetes de su distribución;
 Las combinaciones de teclas que se enumeran a continuación están configuradas de forma predeterminada. Además, si usted
 compilo `ncspot` con soporte [MPRIS], es posible que pueda usar teclas de medios para controlar reproducción.
 
-[MPRIS]:https://wiki.archlinux.org/title/MPRIS
+
+[Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
 
 ### Navegación
 
