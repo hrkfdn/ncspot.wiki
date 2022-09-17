@@ -33,7 +33,7 @@ brew install ncspot
 
 ### En Windows
 
-`ncspot` Está disponible en el gestor de paquetes [Scoop](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip):
+`ncspot` Está disponible en el gestor de paquetes [Scoop](https://scoop.sh/):
 
 ```powershell
 scoop install ncspot
