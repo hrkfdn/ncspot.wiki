@@ -63,7 +63,49 @@ if you compiled `ncspot` with [MPRIS] support, you may be able to use media keys
 | <kbd>F8</kbd> | Album cover (if created with the “cover” function). |
 | <kbd>/</kbd> | Open a search bar similar to [Vim]. |
 | <kbd>:</kbd> | Open a command prompt similar to [Vim]. |
-| <kbd>Esc</kbd> | Close the search bar similar to [Vim] or the command prompt.. |
+| <kbd>Esc</kbd> | Close the search bar similar to [Vim] or the command prompt. |
 | <kbd>Q</kbd> | Exit `ncspot`. |
+| `+`           | volup 1         |
+| `_`           | voldown 1       |
+| `<`           | playnext; move down 1 |
+| `>`           | previous        |
+| `?`           | help            |
+| `Backspace`   | back            |
+| `Ctrl+a`      | move left 1     |
+| `Ctrl+e`      | move right 1    |
+| `Ctrl+l`      | redraw          |
+| `Ctrl+n`      | move down 1     |
+| `Ctrl+p`      | move up 1       |
+| `Ctrl+s`      | save queue      |
+| `Ctrl+v`      | insert          |
+| `Down`        | move down 1     |
+| `End`         | move bottom     |
+| `Enter`       | play            |
+| `F1`          | focus queue     |
+| `F2`          | focus search    |
+| `F3`          | focus library   |
+| `Home`        | move top        |
+| `Left`        | move left 1     |
+| `PageDown`    | move down 5     |
+| `PageUp`      | move up 5       |
+| `Right`       | move right 1    |
+| `Shift+Down`  | shift down 1    |
+| `Shift+Up`    | shift up 1      |
+| `Shift+a`     | goto artist     |
+| `Shift+b`     | seek -10000     |
+| `Shift+f`     | seek +10000     |
+| `Shift+m`     | similar current |
+| `Shift+n`     | jumpprevious    |
+| `Shift+o`     | open current    |
+| `Shift+p`     | playpause       |
+| `Shift+s`     | stop            |
+| `Shift+u`     | update          |
+| `Shift+x`     | share current   |
+| `Space`       | queue; move down 1 |
+| `Up`          | move up 1       |
+| `[`           | voldown 5       |
+| `]`           | volup 5         |
+| `a`           | goto album      |
+| `b`           | seek -1000      |
 
 [Vim]:https://invidious.snopyta.org/TmNa4y-K5Z8
